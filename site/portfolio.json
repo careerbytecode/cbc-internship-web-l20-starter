@@ -1,0 +1,14 @@
+{
+ "name": "Your Name",
+ "headline": "Full-stack Web intern who ships tested software",
+ "email": "you@example.com",
+ "github": "https://github.com/your-github-name",
+ "bytespace": "https://www.careerbytecode.in/bytespace/",
+ "base_url": "https://your-github-name.github.io/portfolio",
+ "color": "#F97316",
+ "project": "Listing check",
+ "summary": "I built Listing check from a first mini app to a delivered product: tested, reviewed, integrated with a partner API and shipped through my own CI/CD pipeline.",
+ "problem": "People who list products online should get a clear, safe answer fast, from an app that keeps working when things go wrong.",
+ "about": "I am a CareerByteCode intern on the Full-stack Web track. I learn by building one real app level by level and proving every release with tests and checks.",
+ "skills": ["JavaScript (Node.js 18+)", "Testing with node and assert", "REST APIs and webhooks", "Store migrations", "Git, pull requests and code review", "CI/CD with GitHub Actions", "Docker and deploy config", "Writing clear docs"]
+}

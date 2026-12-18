@@ -1,0 +1,16 @@
+name: review
+on: [pull_request]
+jobs:
+  rubric:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Rubric on the changed JavaScript files (a blocker fails this step)
+        run: |
+          FILES=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- '*.js' | grep -v '^review/' || true)
+          if [ -n "$FILES" ]; then node tools/review.js $FILES; fi

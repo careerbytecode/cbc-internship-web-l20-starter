@@ -1,0 +1,1 @@
+# Nothing to install: Node.js 18 or newer only (no npm packages). Check with: node --version

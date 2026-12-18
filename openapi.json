@@ -1,0 +1,134 @@
+{
+ "components": {
+  "securitySchemes": {
+   "key": {
+    "in": "header",
+    "name": "X-API-Key",
+    "type": "apiKey"
+   }
+  }
+ },
+ "info": {
+  "title": "listing check app",
+  "version": "3.3"
+ },
+ "openapi": "3.0.3",
+ "paths": {
+  "/": {
+   "get": {
+    "security": [],
+    "summary": "The page"
+   },
+   "post": {
+    "security": [],
+    "summary": "The form sends one input"
+   }
+  },
+  "/api/answer": {
+   "get": {
+    "security": [],
+    "summary": "One saved answer by its id"
+   }
+  },
+  "/api/batch": {
+   "post": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "Up to 20 inputs in one call"
+   }
+  },
+  "/api/docs": {
+   "get": {
+    "security": [],
+    "summary": "Every route of the app"
+   }
+  },
+  "/api/export.csv": {
+   "get": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "Every answer as CSV for a spreadsheet"
+   }
+  },
+  "/api/predict": {
+   "post": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "One answer for one JSON input"
+   }
+  },
+  "/api/range": {
+   "get": {
+    "security": [],
+    "summary": "Answers by a range of ids (at most 50)"
+   }
+  },
+  "/api/recent": {
+   "get": {
+    "security": [],
+    "summary": "The 10 newest answers"
+   }
+  },
+  "/api/search": {
+   "get": {
+    "security": [],
+    "summary": "Newest answers, one label if asked"
+   }
+  },
+  "/api/stats": {
+   "get": {
+    "security": [],
+    "summary": "Totals per label and the average score"
+   }
+  },
+  "/api/version": {
+   "get": {
+    "security": [],
+    "summary": "The app version and its feature routes"
+   }
+  },
+  "/api/whatif": {
+   "post": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "Try other values: what your app would answer if one field had other values"
+   }
+  },
+  "/health": {
+   "get": {
+    "security": [],
+    "summary": "Is the app up?"
+   }
+  },
+  "/hooks/partner": {
+   "post": {
+    "security": [],
+    "summary": "Signed webhook events from the partner, each once"
+   }
+  },
+  "/metrics": {
+   "get": {
+    "security": [],
+    "summary": "Requests, errors, slowest call"
+   }
+  },
+  "/ready": {
+   "get": {
+    "security": [],
+    "summary": "Can the app do its job? (store + settings)"
+   }
+  }
+ }
+}
